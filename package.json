@@ -1,0 +1,10 @@
+{
+  "name": "one-line-exit",
+  "version": "1.0.0",
+  "description": "The One-Line Exit solution for make.fun",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT"
+}
