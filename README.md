@@ -1,11 +1,11 @@
-# One-Line Exit
+# Shikaku Blitz
 
-[![make.fun · u-kreutzx-the-one-line-exit-1dc652d1](https://make.fun/badge/u-kreutzx-the-one-line-exit-1dc652d1.svg)](https://make.fun/bounty/u-kreutzx-the-one-line-exit-1dc652d1?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-the-one-line-exit-1dc652d1)
+[![make.fun · u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6](https://make.fun/badge/u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6.svg)](https://make.fun/bounty/u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6)
 
-An elegant and robust implementation of "The One-Line Exit" bounty for make.fun.
+Fast exact Shikaku solver in Python 3.13 for make.fun.
 
 ## Run it
 
 ```sh
-node index.js
+python3 main.py
 ```
